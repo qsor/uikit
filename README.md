@@ -2,16 +2,16 @@
 
 Учебный UI-кит на React + Vite с архитектурой FSD.
 
-## Стек
+## Стек технологий
 
-- React + Vite
-- JavaScript
-- React Router DOM
-- Zustand
-- i18next (RU / EN)
-- lucide-react
-- 2GIS MapGL JS API
-- 2GIS Geocoder API
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=reactrouter&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat)
+![i18next](https://img.shields.io/badge/i18next-26A69A?style=flat&logo=i18next&logoColor=white)
+![Lucide](https://img.shields.io/badge/Lucide-000000?style=flat&logo=lucide&logoColor=white)
+![2GIS](https://img.shields.io/badge/2GIS-00A54F?style=flat)
 
 ## Компоненты
 
