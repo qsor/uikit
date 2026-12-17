@@ -13,6 +13,14 @@ UI-кит на React + Vite с архитектурой FSD.
 ![Lucide](https://img.shields.io/badge/Lucide-000000?style=flat&logo=lucide&logoColor=white)
 ![2GIS](https://img.shields.io/badge/2GIS-00A54F?style=flat)
 
+
+## Demo
+
+**[Открыть Live Demo](https://uikit-qsor.vercel.app/)**
+
+Интерактивная демонстрация проекта с возможностью протестировать компоненты и функциональность приложения прямо в браузере.
+
+
 ## Компоненты
 
 Расположены в `src/shared/ui`:
