@@ -29,7 +29,7 @@ UI-кит на React + Vite с архитектурой FSD.
 | Путь | Описание |
 |---|---|
 | `/` | Input, Button, Form |
-| `/pagination` | Пагинация с 47 тестовыми элементами |
+| `/pagination` | Пагинация с 47 элементами |
 | `/modal` | Modal |
 | `/map` | 2GIS Geocoder и карта |
 | `/store` | Zustand Store |
