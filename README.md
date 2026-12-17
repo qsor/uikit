@@ -1,6 +1,6 @@
 # UI Kit HEXLET
 
-Учебный UI-кит на React + Vite с архитектурой FSD.
+UI-кит на React + Vite с архитектурой FSD.
 
 ## Стек технологий
 
