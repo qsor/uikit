@@ -1,4 +1,4 @@
-# Exam UI Kit
+# UI Kit HEXLET
 
 Учебный UI-кит на React + Vite с архитектурой FSD.
 
