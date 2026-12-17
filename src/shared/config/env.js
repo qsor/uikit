@@ -1,0 +1,1 @@
+export const TWO_GIS_KEY = import.meta.env.VITE_2GIS_KEY ?? '';
